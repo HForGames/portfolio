@@ -37,7 +37,7 @@ function Carousel(props: props) {
             {props.images.map((e, i) => {
                 return (
                     <img key={i} src={e} alt={props.alts[i]}
-                         className={`carousel-img ${(i === current) ? "active" : "inactive"}`}/>
+                         className={`carousel-img rounded ${(i === current) ? "active" : "inactive"}`}/>
                 )
             })}
             {current !== length - 1 ? <button className={"carousel-control-next"} aria-label={"next image"} onClick={() => {

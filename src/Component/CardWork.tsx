@@ -22,8 +22,8 @@ function CardWork(props: props) {
             <div className={"img-double-work"}>
                 <Carousel className={"w-full"} images={props.images} alts={props.alts}/>
             </div>
-            <p className={"text-lg"}>{props.description}</p>
-            <hr className={"reveal w-1/2 m-2"}/>
+            <p className={"text-lg mt-2 md:m-6"}>{props.description}</p>
+            <hr className={"reveal w-1/2 m-6"}/>
             <div className={"flex flex-row justify-around w-full border-third"}>
                 {props?.siteLink ?
                     <a href={props?.siteLink} aria-label={`Go on ${props.title}`} target={"_blank"} rel={"noreferrer"}><Site className={"w-8"}

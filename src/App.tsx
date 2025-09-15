@@ -40,6 +40,12 @@ import TrackapProfile from "./assets/images/Trackap/Profile.png"
 import TrackapStatistics from "./assets/images/Trackap/Statistics.png"
 import TrackapCustomisation from "./assets/images/Trackap/Customisation.png"
 
+import LeagueOfLegends from "./assets/images/LeagueOfLegends/LeagueofLegends.jpg"
+
+import Thesis from "./assets/images/Thesis/img.png"
+
+import JSCMP from "./assets/images/JS-CMP/logo.png"
+
 const Competences = [
     {
         image: imgAsm,
@@ -109,19 +115,43 @@ const Competences = [
 
 const Works = [
     {
+        images: [Thesis],
+        alts: ["Thesis"],
+        title: "Mémoire de recherche",
+        description: "Durant mon année à l'université de Kent, j'ai rédigé un mémoire de recherche sur la construction de graphes de connaissances temporelles pour l'évolution des marchés financiers en utilisant des modèles de langage de grande taille.",
+        link: "https://hgalan.dev/University_of_Kent_Thesis.pdf",
+    },
+    {
         images: [SortifyHome, SortifyDashboard, SortifySort, SortifyCreate, SortifyFinish],
         alts: ["Sortify home", "Sortify dashboard", "Sortify sort", "Sortify create", "Sortify finish"],
         title: "Sortify",
-        description: "Sortify est une application web qui permet de trier ses musiques en fonction de leur genre à partir de Spotify.",
+        description: "Sortify est l'un de mes projet de long date. Sortify est une application web qui permet de trier ses musiques en fonction de leur genre à partir de Spotify. Il compte aujourd'hui plus de 500 utilisateurs actifs par mois.",
         link: "https://www.sortify.fr/",
         github: "https://github.com/SimonBandiera/Sortify"
     },
     {
+        images: [LeagueOfLegends],
+        alts: ["LeagueOfLegends"],
+        title: "League of Legends Prediction",
+        description: "Lors de mon année à l'université de Kent, j'ai réalisé un projet de prédiction du gagnant d'une partie de League of Legends minute par minute en utilisant des techniques de machine learning. Le modèle a atteint une précision de 75% sur un ensemble de données de 200 000 parties.",
+        link: "https://github.com/YoungSnoww/LeagueOfLegendsModelBenchmark/blob/main/BenchmarkResults.md",
+        github: "https://github.com/YoungSnoww/LeagueOfLegendsModelBenchmark/tree/main"
+    },
+    {
+        images: [JSCMP],
+        alts: ["JS-CMP Logo"],
+        title: "JS-CMP",
+        description: "JS‑CMP est un projet open‑source, co‑créé avec deux collaborateurs, qui comble le fossé entre JavaScript et C++. Son transpileur convertit le code JavaScript en C++ et le compile en exécutables haute performance, permettant aux développeurs JavaScript de bénéficier de la rapidité et de l’efficacité de C++ sans changer de langage.",
+        link: "https://js-cmp.github.io/web/",
+        github: "https://github.com/JS-CMP"
+    },
+
+    {
         images: [TrackapMap, TrackapStatistics, TrackapCustomisation, TrackapProfile],
         alts: ["Trackap Map", "Trackap Statistics", "Trackap Customisation", "Trackap Profile"],
         title: "Trackap",
-        description: "J'ai travaillé auprès de Trackap pendant 6 mois, où j'ai appris ReactJs, Mongo. J'ai été en mesure de travailler à la fois sur le back-end et à le front-end.",
-        link: "https://b2b.trackap.com/",
+        description: "J'ai pu travaillez en tant que développeur fullstack avec Trackap, une startup qui propose des traceurs GPS pour les vélos électriques.",
+        link: "https://trackap.com/",
     }
 ]
 
