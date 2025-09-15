@@ -252,19 +252,6 @@ function App() {
                                                        siteLink={e?.link}/>)}
                     </div>
                 </div>
-                <div id={"Experience"} className={"flex flex-col justify-center min-h-screen"}>
-                    <div className={"flex justify-between gap-5 mt-2"}>
-                        <h1 className={"text-2xl lg:text-5xl reveal"}>Compétences</h1>
-                        <div className={"flex flex-col justify-center w-1/3"}>
-                            <hr className={"reveal"}/>
-                        </div>
-                    </div>
-                    <div className={"grid grid-cols-4 lg:grid-cols-6 gap-5 mt-6 lg:mt-10"}>
-                        {Competences.map((e, i) => <CardCompetence key={i} image={e.image} alt={e.alt}
-                                                                   max={100} min={0}
-                                                                   color={defaultTheme.theme.colors.third}/>)}
-                    </div>
-                </div>
                 <div id={"Contact"} className={"flex flex-col justify-center min-h-screen h-screen"}>
                     <div className={"flex justify-between gap-5 mt-2"}>
                         <h1 className={"text-2xl lg:text-5xl reveal"}>Contact</h1>
