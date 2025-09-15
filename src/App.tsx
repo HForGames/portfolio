@@ -3,7 +3,6 @@ import defaultTheme from "./constant";
 
 import Navbar from "./Component/Navbar";
 import CardWork from "./Component/CardWork";
-import CardCompetence from "./Component/CardCompetence";
 
 import SvgArrow from "./Svg/ArrowDown";
 import SvgMail from "./Svg/Mail";
@@ -12,22 +11,6 @@ import SvgGithub from "./Svg/Github";
 import SvgPhone from "./Svg/Phone";
 
 import imgMe from "./assets/images/me.jpg";
-import imgAsm from "./assets/images/asm.png";
-import imgHaskell from "./assets/images/haskell.png";
-import imgJava from "./assets/images/java.png";
-import imgPytorch from "./assets/images/pytorch.png";
-import imgTensorflow from "./assets/images/tensorflow.png";
-import imgScikit from "./assets/images/scikit-learn.png";
-import imgNumpy from "./assets/images/numpy.png";
-import imgPandas from "./assets/images/pandas.png";
-import imgReact from "./assets/images/react.png";
-import imgNode from "./assets/images/node.png";
-import imgPython from "./assets/images/python.png";
-import imgC from "./assets/images/c.png";
-import imgCpp from "./assets/images/cpp.png";
-import imgMongoDB from "./assets/images/mongodb.png";
-import imgSql from "./assets/images/sql.png";
-import imgGit from "./assets/images/git.png";
 
 import SortifyDashboard from "./assets/images/Sortify/dashboard.png";
 import SortifyCreate from "./assets/images/Sortify/create.png";
@@ -45,73 +28,6 @@ import LeagueOfLegends from "./assets/images/LeagueOfLegends/LeagueofLegends.jpg
 import Thesis from "./assets/images/Thesis/img.png"
 
 import JSCMP from "./assets/images/JS-CMP/logo.png"
-
-const Competences = [
-    {
-        image: imgAsm,
-        alt: "ASM Logo",
-    },
-    {
-        image: imgHaskell,
-        alt: "Haskell Logo",
-    },
-    {
-        image: imgC,
-        alt: "C Logo",
-    },
-    {
-        image: imgCpp,
-        alt: "C++ Logo",
-    },
-    {
-        image: imgPython,
-        alt: "Python Logo",
-    },
-    {
-        image: imgJava,
-        alt: "Java Logo",
-    },
-    {
-        image: imgPytorch,
-        alt: "Pytorch Logo",
-    },
-    {
-        image: imgTensorflow,
-        alt: "Tensorflow Logo",
-    },
-    {
-        image: imgScikit,
-        alt: "Scikit-learn Logo",
-    },
-    {
-        image: imgPandas,
-        alt: "Pandas Logo",
-    },
-    {
-        image: imgNumpy,
-        alt: "Numpy Logo",
-    },
-    {
-        image: imgReact,
-        alt: "React Logo",
-    },
-    {
-        image: imgNode,
-        alt: "NodeJs Logo",
-    },
-    {
-        image: imgMongoDB,
-        alt: "MongoDB Logo",
-    },
-    {
-        image: imgSql,
-        alt: "Sql Logo",
-    },
-    {
-        image: imgGit,
-        alt: "Git Logo",
-    }
-]
 
 const Works = [
     {
